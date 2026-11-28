@@ -36,7 +36,7 @@ const hm = s => { const m = 480 + s * 30; return String(m / 60 | 0).padStart(2, 
 const BASE = [{ id: "workshop", n: "Workshop", c: "#2f5bff" }, { id: "training", n: "Gemeinsames Training", c: "#12a37f" }, { id: "comp", n: "Competition", c: "#e5484d" }];
 const PAL = ["#8b5cf6", "#f59e0b", "#0ea5e9", "#db2777", "#475569"];
 const CATS = { Programm: "#2f5bff", Unterkunft: "#12a37f", Sonstiges: "#f59e0b" };
-const UNIS = ["Uni Regensburg", "TU/LMU München", "THI Ingolstadt", "FAU Erlangen-Nürnberg"];
+const UNIS = ["Uni Regensburg", "TU/LMU München", "THI Ingolstadt", "FAU Erlangen-Nürnberg", "extern"];
 
 let tab = "feed", day = 1, sel = null, pending = false, dragged = null, sortBy = "neu", replyTo = null, calM = [new Date().getFullYear(), new Date().getMonth()];
 let user = JSON.parse(localStorage.getItem("user") || "null");
